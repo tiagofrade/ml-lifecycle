@@ -1,0 +1,19 @@
+{
+  "constraint": {
+    "metric": "train_time_s",
+    "operator": "<",
+    "threshold": 0.1,
+    "description": "Training time must be below 0.1 second(s)"
+  },
+  "selection_rule": "Maximize cross-validated accuracy among eligible models. Tie-break by training time.",
+  "selected_model": "model_M04",
+  "selected_metrics": {
+    "cv_accuracy": 0.8233,
+    "accuracy": 0.7786,
+    "f1": 0.7315,
+    "train_time_s": 0.0032,
+    "inf_time_s": 0.000791
+  },
+  "n_eligible_models": 8,
+  "n_total_models": 12
+}

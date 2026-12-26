@@ -1,0 +1,14 @@
+aiohttp
+cachetools
+fastapi
+httpx
+joblib
+matplotlib
+numpy
+pandas
+pytest
+scikit-learn
+sentence-transformers
+torch
+torchvision
+uvicorn

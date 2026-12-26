@@ -1,0 +1,6 @@
+{
+  "model_id": "rf",
+  "algorithm": "RandomForest",
+  "accuracy": 0.6463090812533192,
+  "model_path": "models/rf.pkl"
+}

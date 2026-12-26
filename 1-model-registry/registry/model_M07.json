@@ -1,0 +1,26 @@
+{
+  "model_id": "model_M07",
+  "algorithm": "RandomForest",
+  "hyperparameters": {
+    "n_estimators": 100,
+    "max_depth": null
+  },
+  "dataset_version": 3,
+  "model_path": "models/model_M07.joblib",
+  "metrics": {
+    "accuracy": 0.7672,
+    "precision": 0.7879,
+    "recall": 0.661,
+    "f1": 0.7189,
+    "cv_accuracy": 0.7889
+  },
+  "train_time_s": 0.1932,
+  "inference_time_s": 0.009734,
+  "created_at": "2026-12-26T18:25:35.573134",
+  "lineage": {
+    "parent_models": [
+      "model_M06"
+    ],
+    "relation": "retrained_on_different_dataset -- feature engineering in ds_v3"
+  }
+}

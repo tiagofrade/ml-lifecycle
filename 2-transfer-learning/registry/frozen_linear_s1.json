@@ -1,0 +1,27 @@
+{
+  "run_id": "frozen_linear",
+  "seed": 1,
+  "init": "pretrained",
+  "frozen_layers": [
+    "conv1",
+    "bn1",
+    "layer1",
+    "layer2",
+    "layer3",
+    "layer4"
+  ],
+  "epochs": 5,
+  "optimizer": "Adam",
+  "lr": 0.001,
+  "batch_size": 64,
+  "image_size": 224,
+  "optimizations": [],
+  "accuracy": 0.856,
+  "train_time_s": 199.65381030004937,
+  "inference_time_ms": 239.17272000107914,
+  "trainable_params": 5130,
+  "total_params": 11181642,
+  "device": "cuda",
+  "model_path": "models\\frozen_linear_s1.pt",
+  "created_at": "2026-12-26T20:06:23Z"
+}

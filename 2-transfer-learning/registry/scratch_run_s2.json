@@ -1,0 +1,20 @@
+{
+  "run_id": "scratch_run",
+  "seed": 2,
+  "init": "scratch",
+  "frozen_layers": [],
+  "epochs": 5,
+  "optimizer": "Adam",
+  "lr": 0.001,
+  "batch_size": 64,
+  "image_size": 224,
+  "optimizations": [],
+  "accuracy": 0.6445,
+  "train_time_s": 491.3053507999284,
+  "inference_time_ms": 236.74395999405533,
+  "trainable_params": 11181642,
+  "total_params": 11181642,
+  "device": "cuda",
+  "model_path": "models\\scratch_run_s2.pt",
+  "created_at": "2026-12-26T20:22:29Z"
+}

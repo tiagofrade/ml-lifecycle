@@ -1,0 +1,25 @@
+{
+  "model_id": "model_M05",
+  "algorithm": "DecisionTree",
+  "hyperparameters": {
+    "max_depth": 10
+  },
+  "dataset_version": 2,
+  "model_path": "models/model_M05.joblib",
+  "metrics": {
+    "accuracy": 0.7901,
+    "precision": 0.8387,
+    "recall": 0.661,
+    "f1": 0.7393,
+    "cv_accuracy": 0.7603
+  },
+  "train_time_s": 0.0034,
+  "inference_time_s": 0.000763,
+  "created_at": "2026-12-26T18:25:33.160765",
+  "lineage": {
+    "parent_models": [
+      "model_M04"
+    ],
+    "relation": "hyperparameter_tuning -- max_depth increased from 3 to 10"
+  }
+}

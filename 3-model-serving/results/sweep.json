@@ -1,0 +1,857 @@
+[
+  {
+    "mode": "baseline",
+    "repeat_rate": 0.0,
+    "rps": 1,
+    "requests": 29,
+    "errors": 0,
+    "mean_ms": 57.76548781568157,
+    "p95_ms": 120.81775557774677,
+    "throughput": 0.9823022931545683,
+    "server": {
+      "mode": "baseline",
+      "queued": 0,
+      "prediction_hits": 0,
+      "prediction_misses": 29,
+      "embedding_hits": 0,
+      "texts_encoded": 29,
+      "batches": 29
+    }
+  },
+  {
+    "mode": "baseline",
+    "repeat_rate": 0.0,
+    "rps": 5,
+    "requests": 167,
+    "errors": 0,
+    "mean_ms": 43.90417081507317,
+    "p95_ms": 105.79612522012208,
+    "throughput": 5.563024369183545,
+    "server": {
+      "mode": "baseline",
+      "queued": 0,
+      "prediction_hits": 0,
+      "prediction_misses": 167,
+      "embedding_hits": 0,
+      "texts_encoded": 167,
+      "batches": 167
+    }
+  },
+  {
+    "mode": "baseline",
+    "repeat_rate": 0.0,
+    "rps": 10,
+    "requests": 317,
+    "errors": 0,
+    "mean_ms": 83.08804873298119,
+    "p95_ms": 202.62510009316298,
+    "throughput": 10.636243761596104,
+    "server": {
+      "mode": "baseline",
+      "queued": 0,
+      "prediction_hits": 0,
+      "prediction_misses": 317,
+      "embedding_hits": 0,
+      "texts_encoded": 317,
+      "batches": 317
+    }
+  },
+  {
+    "mode": "baseline",
+    "repeat_rate": 0.0,
+    "rps": 20,
+    "requests": 601,
+    "errors": 0,
+    "mean_ms": 404.61064490743877,
+    "p95_ms": 922.4623947247821,
+    "throughput": 20.050195547808013,
+    "server": {
+      "mode": "baseline",
+      "queued": 0,
+      "prediction_hits": 0,
+      "prediction_misses": 601,
+      "embedding_hits": 0,
+      "texts_encoded": 601,
+      "batches": 601
+    }
+  },
+  {
+    "mode": "baseline",
+    "repeat_rate": 0.0,
+    "rps": 30,
+    "requests": 903,
+    "errors": 0,
+    "mean_ms": 7933.469284184716,
+    "p95_ms": 14288.252592744004,
+    "throughput": 20.074540392143223,
+    "server": {
+      "mode": "baseline",
+      "queued": 0,
+      "prediction_hits": 0,
+      "prediction_misses": 903,
+      "embedding_hits": 0,
+      "texts_encoded": 903,
+      "batches": 903
+    }
+  },
+  {
+    "mode": "baseline",
+    "repeat_rate": 0.1,
+    "rps": 1,
+    "requests": 30,
+    "errors": 1,
+    "mean_ms": 60.717728000251526,
+    "p95_ms": 127.53141280635487,
+    "throughput": 0.9750694806769473,
+    "server": {
+      "mode": "baseline",
+      "queued": 0,
+      "prediction_hits": 0,
+      "prediction_misses": 29,
+      "embedding_hits": 0,
+      "texts_encoded": 29,
+      "batches": 29
+    }
+  },
+  {
+    "mode": "baseline",
+    "repeat_rate": 0.1,
+    "rps": 5,
+    "requests": 164,
+    "errors": 0,
+    "mean_ms": 44.354837118522944,
+    "p95_ms": 102.95583670404493,
+    "throughput": 5.516937627585437,
+    "server": {
+      "mode": "baseline",
+      "queued": 0,
+      "prediction_hits": 0,
+      "prediction_misses": 164,
+      "embedding_hits": 0,
+      "texts_encoded": 164,
+      "batches": 164
+    }
+  },
+  {
+    "mode": "baseline",
+    "repeat_rate": 0.1,
+    "rps": 10,
+    "requests": 319,
+    "errors": 0,
+    "mean_ms": 85.13506108839339,
+    "p95_ms": 194.7527042660482,
+    "throughput": 10.629704989799487,
+    "server": {
+      "mode": "baseline",
+      "queued": 0,
+      "prediction_hits": 0,
+      "prediction_misses": 319,
+      "embedding_hits": 0,
+      "texts_encoded": 319,
+      "batches": 319
+    }
+  },
+  {
+    "mode": "baseline",
+    "repeat_rate": 0.1,
+    "rps": 20,
+    "requests": 599,
+    "errors": 0,
+    "mean_ms": 601.4281913755241,
+    "p95_ms": 1120.4831015946543,
+    "throughput": 19.85043910345937,
+    "server": {
+      "mode": "baseline",
+      "queued": 0,
+      "prediction_hits": 0,
+      "prediction_misses": 599,
+      "embedding_hits": 0,
+      "texts_encoded": 599,
+      "batches": 599
+    }
+  },
+  {
+    "mode": "baseline",
+    "repeat_rate": 0.1,
+    "rps": 30,
+    "requests": 914,
+    "errors": 0,
+    "mean_ms": 8392.100647152089,
+    "p95_ms": 15426.97651439264,
+    "throughput": 19.782369178611084,
+    "server": {
+      "mode": "baseline",
+      "queued": 0,
+      "prediction_hits": 0,
+      "prediction_misses": 914,
+      "embedding_hits": 0,
+      "texts_encoded": 914,
+      "batches": 914
+    }
+  },
+  {
+    "mode": "baseline",
+    "repeat_rate": 0.2,
+    "rps": 1,
+    "requests": 30,
+    "errors": 1,
+    "mean_ms": 41.09853933556138,
+    "p95_ms": 89.03151704278434,
+    "throughput": 1.0014418033900052,
+    "server": {
+      "mode": "baseline",
+      "queued": 0,
+      "prediction_hits": 0,
+      "prediction_misses": 29,
+      "embedding_hits": 0,
+      "texts_encoded": 29,
+      "batches": 29
+    }
+  },
+  {
+    "mode": "baseline",
+    "repeat_rate": 0.2,
+    "rps": 5,
+    "requests": 159,
+    "errors": 0,
+    "mean_ms": 49.24206577354492,
+    "p95_ms": 118.02790250569682,
+    "throughput": 5.310045881086112,
+    "server": {
+      "mode": "baseline",
+      "queued": 0,
+      "prediction_hits": 0,
+      "prediction_misses": 159,
+      "embedding_hits": 0,
+      "texts_encoded": 159,
+      "batches": 159
+    }
+  },
+  {
+    "mode": "baseline",
+    "repeat_rate": 0.2,
+    "rps": 10,
+    "requests": 321,
+    "errors": 0,
+    "mean_ms": 76.47796857009874,
+    "p95_ms": 185.1766944683071,
+    "throughput": 10.713725389301676,
+    "server": {
+      "mode": "baseline",
+      "queued": 0,
+      "prediction_hits": 0,
+      "prediction_misses": 321,
+      "embedding_hits": 0,
+      "texts_encoded": 321,
+      "batches": 321
+    }
+  },
+  {
+    "mode": "baseline",
+    "repeat_rate": 0.2,
+    "rps": 20,
+    "requests": 617,
+    "errors": 0,
+    "mean_ms": 815.4542809244697,
+    "p95_ms": 1595.02132169721,
+    "throughput": 20.063340649342816,
+    "server": {
+      "mode": "baseline",
+      "queued": 0,
+      "prediction_hits": 0,
+      "prediction_misses": 617,
+      "embedding_hits": 0,
+      "texts_encoded": 617,
+      "batches": 617
+    }
+  },
+  {
+    "mode": "baseline",
+    "repeat_rate": 0.2,
+    "rps": 30,
+    "requests": 913,
+    "errors": 0,
+    "mean_ms": 8975.719646239599,
+    "p95_ms": 17197.5887569092,
+    "throughput": 19.25232452684965,
+    "server": {
+      "mode": "baseline",
+      "queued": 0,
+      "prediction_hits": 0,
+      "prediction_misses": 913,
+      "embedding_hits": 0,
+      "texts_encoded": 913,
+      "batches": 913
+    }
+  },
+  {
+    "mode": "batching",
+    "repeat_rate": 0.0,
+    "rps": 1,
+    "requests": 29,
+    "errors": 0,
+    "mean_ms": 98.19259127368609,
+    "p95_ms": 138.49821946484226,
+    "throughput": 0.9807258324179265,
+    "server": {
+      "mode": "batching",
+      "queued": 0,
+      "prediction_hits": 0,
+      "prediction_misses": 29,
+      "embedding_hits": 0,
+      "texts_encoded": 29,
+      "batches": 27
+    }
+  },
+  {
+    "mode": "batching",
+    "repeat_rate": 0.0,
+    "rps": 5,
+    "requests": 167,
+    "errors": 0,
+    "mean_ms": 143.44797085861762,
+    "p95_ms": 235.3614164547792,
+    "throughput": 5.550448847173282,
+    "server": {
+      "mode": "batching",
+      "queued": 0,
+      "prediction_hits": 0,
+      "prediction_misses": 167,
+      "embedding_hits": 0,
+      "texts_encoded": 167,
+      "batches": 129
+    }
+  },
+  {
+    "mode": "batching",
+    "repeat_rate": 0.0,
+    "rps": 10,
+    "requests": 317,
+    "errors": 0,
+    "mean_ms": 158.90866170458455,
+    "p95_ms": 333.088127105769,
+    "throughput": 10.607117794308568,
+    "server": {
+      "mode": "batching",
+      "queued": 0,
+      "prediction_hits": 0,
+      "prediction_misses": 317,
+      "embedding_hits": 0,
+      "texts_encoded": 317,
+      "batches": 185
+    }
+  },
+  {
+    "mode": "batching",
+    "repeat_rate": 0.0,
+    "rps": 20,
+    "requests": 601,
+    "errors": 0,
+    "mean_ms": 197.22876597926592,
+    "p95_ms": 332.71489792382704,
+    "throughput": 20.014951668428647,
+    "server": {
+      "mode": "batching",
+      "queued": 0,
+      "prediction_hits": 0,
+      "prediction_misses": 601,
+      "embedding_hits": 0,
+      "texts_encoded": 601,
+      "batches": 210
+    }
+  },
+  {
+    "mode": "batching",
+    "repeat_rate": 0.0,
+    "rps": 30,
+    "requests": 903,
+    "errors": 0,
+    "mean_ms": 242.6874252999202,
+    "p95_ms": 403.0939386667384,
+    "throughput": 29.911098947148705,
+    "server": {
+      "mode": "batching",
+      "queued": 0,
+      "prediction_hits": 0,
+      "prediction_misses": 903,
+      "embedding_hits": 0,
+      "texts_encoded": 903,
+      "batches": 189
+    }
+  },
+  {
+    "mode": "batching",
+    "repeat_rate": 0.1,
+    "rps": 1,
+    "requests": 30,
+    "errors": 0,
+    "mean_ms": 108.88713470493389,
+    "p95_ms": 139.74437242098165,
+    "throughput": 1.0066817764688571,
+    "server": {
+      "mode": "batching",
+      "queued": 0,
+      "prediction_hits": 0,
+      "prediction_misses": 30,
+      "embedding_hits": 0,
+      "texts_encoded": 30,
+      "batches": 29
+    }
+  },
+  {
+    "mode": "batching",
+    "repeat_rate": 0.1,
+    "rps": 5,
+    "requests": 164,
+    "errors": 0,
+    "mean_ms": 122.78621879285306,
+    "p95_ms": 187.73607630231578,
+    "throughput": 5.50684937560562,
+    "server": {
+      "mode": "batching",
+      "queued": 0,
+      "prediction_hits": 2,
+      "prediction_misses": 162,
+      "embedding_hits": 0,
+      "texts_encoded": 162,
+      "batches": 126
+    }
+  },
+  {
+    "mode": "batching",
+    "repeat_rate": 0.1,
+    "rps": 10,
+    "requests": 319,
+    "errors": 0,
+    "mean_ms": 145.83923186171015,
+    "p95_ms": 260.32431542684486,
+    "throughput": 10.61309289164964,
+    "server": {
+      "mode": "batching",
+      "queued": 0,
+      "prediction_hits": 13,
+      "prediction_misses": 306,
+      "embedding_hits": 0,
+      "texts_encoded": 306,
+      "batches": 190
+    }
+  },
+  {
+    "mode": "batching",
+    "repeat_rate": 0.1,
+    "rps": 20,
+    "requests": 599,
+    "errors": 0,
+    "mean_ms": 206.22435467095855,
+    "p95_ms": 357.0560451666059,
+    "throughput": 19.89338302437222,
+    "server": {
+      "mode": "batching",
+      "queued": 0,
+      "prediction_hits": 27,
+      "prediction_misses": 572,
+      "embedding_hits": 0,
+      "texts_encoded": 572,
+      "batches": 208
+    }
+  },
+  {
+    "mode": "batching",
+    "repeat_rate": 0.1,
+    "rps": 30,
+    "requests": 914,
+    "errors": 0,
+    "mean_ms": 245.35939103184705,
+    "p95_ms": 390.678018451669,
+    "throughput": 30.28457631089636,
+    "server": {
+      "mode": "batching",
+      "queued": 0,
+      "prediction_hits": 49,
+      "prediction_misses": 865,
+      "embedding_hits": 0,
+      "texts_encoded": 865,
+      "batches": 183
+    }
+  },
+  {
+    "mode": "batching",
+    "repeat_rate": 0.2,
+    "rps": 1,
+    "requests": 30,
+    "errors": 0,
+    "mean_ms": 105.04116189321459,
+    "p95_ms": 140.17607650310885,
+    "throughput": 1.0332432479563514,
+    "server": {
+      "mode": "batching",
+      "queued": 0,
+      "prediction_hits": 0,
+      "prediction_misses": 30,
+      "embedding_hits": 0,
+      "texts_encoded": 30,
+      "batches": 28
+    }
+  },
+  {
+    "mode": "batching",
+    "repeat_rate": 0.2,
+    "rps": 5,
+    "requests": 159,
+    "errors": 0,
+    "mean_ms": 127.0336267082843,
+    "p95_ms": 201.08979859271494,
+    "throughput": 5.29612389049835,
+    "server": {
+      "mode": "batching",
+      "queued": 0,
+      "prediction_hits": 4,
+      "prediction_misses": 155,
+      "embedding_hits": 0,
+      "texts_encoded": 155,
+      "batches": 123
+    }
+  },
+  {
+    "mode": "batching",
+    "repeat_rate": 0.2,
+    "rps": 10,
+    "requests": 321,
+    "errors": 0,
+    "mean_ms": 147.26171025922338,
+    "p95_ms": 258.4947018931807,
+    "throughput": 10.71158289875099,
+    "server": {
+      "mode": "batching",
+      "queued": 0,
+      "prediction_hits": 28,
+      "prediction_misses": 293,
+      "embedding_hits": 0,
+      "texts_encoded": 293,
+      "batches": 191
+    }
+  },
+  {
+    "mode": "batching",
+    "repeat_rate": 0.2,
+    "rps": 20,
+    "requests": 617,
+    "errors": 0,
+    "mean_ms": 184.96309652866836,
+    "p95_ms": 315.1381509212933,
+    "throughput": 20.57253347323416,
+    "server": {
+      "mode": "batching",
+      "queued": 0,
+      "prediction_hits": 65,
+      "prediction_misses": 552,
+      "embedding_hits": 0,
+      "texts_encoded": 552,
+      "batches": 224
+    }
+  },
+  {
+    "mode": "batching",
+    "repeat_rate": 0.2,
+    "rps": 30,
+    "requests": 913,
+    "errors": 0,
+    "mean_ms": 236.4147943559357,
+    "p95_ms": 385.06965386767575,
+    "throughput": 30.28082657466924,
+    "server": {
+      "mode": "batching",
+      "queued": 0,
+      "prediction_hits": 117,
+      "prediction_misses": 796,
+      "embedding_hits": 0,
+      "texts_encoded": 796,
+      "batches": 192
+    }
+  },
+  {
+    "mode": "sharing",
+    "repeat_rate": 0.0,
+    "rps": 1,
+    "requests": 29,
+    "errors": 0,
+    "mean_ms": 107.57311893329447,
+    "p95_ms": 151.42874999461213,
+    "throughput": 0.9801232657754078,
+    "server": {
+      "mode": "sharing",
+      "queued": 0,
+      "prediction_hits": 0,
+      "prediction_misses": 29,
+      "embedding_hits": 0,
+      "texts_encoded": 29,
+      "batches": 27
+    }
+  },
+  {
+    "mode": "sharing",
+    "repeat_rate": 0.0,
+    "rps": 5,
+    "requests": 167,
+    "errors": 0,
+    "mean_ms": 126.3503971403106,
+    "p95_ms": 209.75308805364782,
+    "throughput": 5.550287490774161,
+    "server": {
+      "mode": "sharing",
+      "queued": 0,
+      "prediction_hits": 0,
+      "prediction_misses": 167,
+      "embedding_hits": 0,
+      "texts_encoded": 167,
+      "batches": 131
+    }
+  },
+  {
+    "mode": "sharing",
+    "repeat_rate": 0.0,
+    "rps": 10,
+    "requests": 317,
+    "errors": 0,
+    "mean_ms": 146.33175188432034,
+    "p95_ms": 292.0913529982229,
+    "throughput": 10.573752455397793,
+    "server": {
+      "mode": "sharing",
+      "queued": 0,
+      "prediction_hits": 0,
+      "prediction_misses": 317,
+      "embedding_hits": 0,
+      "texts_encoded": 317,
+      "batches": 191
+    }
+  },
+  {
+    "mode": "sharing",
+    "repeat_rate": 0.0,
+    "rps": 20,
+    "requests": 601,
+    "errors": 0,
+    "mean_ms": 190.09300364053635,
+    "p95_ms": 331.82706180710045,
+    "throughput": 20.013767740541848,
+    "server": {
+      "mode": "sharing",
+      "queued": 0,
+      "prediction_hits": 0,
+      "prediction_misses": 601,
+      "embedding_hits": 0,
+      "texts_encoded": 601,
+      "batches": 214
+    }
+  },
+  {
+    "mode": "sharing",
+    "repeat_rate": 0.0,
+    "rps": 30,
+    "requests": 903,
+    "errors": 0,
+    "mean_ms": 238.01674454305905,
+    "p95_ms": 393.6591116868715,
+    "throughput": 29.92899073511486,
+    "server": {
+      "mode": "sharing",
+      "queued": 0,
+      "prediction_hits": 0,
+      "prediction_misses": 903,
+      "embedding_hits": 0,
+      "texts_encoded": 903,
+      "batches": 188
+    }
+  },
+  {
+    "mode": "sharing",
+    "repeat_rate": 0.1,
+    "rps": 1,
+    "requests": 30,
+    "errors": 0,
+    "mean_ms": 105.72982471502331,
+    "p95_ms": 146.4338924498671,
+    "throughput": 1.0067870299130663,
+    "server": {
+      "mode": "sharing",
+      "queued": 0,
+      "prediction_hits": 0,
+      "prediction_misses": 30,
+      "embedding_hits": 0,
+      "texts_encoded": 30,
+      "batches": 29
+    }
+  },
+  {
+    "mode": "sharing",
+    "repeat_rate": 0.1,
+    "rps": 5,
+    "requests": 164,
+    "errors": 0,
+    "mean_ms": 113.00615239196742,
+    "p95_ms": 195.32313626813522,
+    "throughput": 5.509016366895387,
+    "server": {
+      "mode": "sharing",
+      "queued": 0,
+      "prediction_hits": 2,
+      "prediction_misses": 162,
+      "embedding_hits": 3,
+      "texts_encoded": 159,
+      "batches": 130
+    }
+  },
+  {
+    "mode": "sharing",
+    "repeat_rate": 0.1,
+    "rps": 10,
+    "requests": 319,
+    "errors": 0,
+    "mean_ms": 138.15901877920427,
+    "p95_ms": 238.18185262955913,
+    "throughput": 10.6165245438763,
+    "server": {
+      "mode": "sharing",
+      "queued": 0,
+      "prediction_hits": 13,
+      "prediction_misses": 306,
+      "embedding_hits": 10,
+      "texts_encoded": 296,
+      "batches": 191
+    }
+  },
+  {
+    "mode": "sharing",
+    "repeat_rate": 0.1,
+    "rps": 20,
+    "requests": 599,
+    "errors": 0,
+    "mean_ms": 189.61050525302704,
+    "p95_ms": 322.70455917879866,
+    "throughput": 19.86954650896452,
+    "server": {
+      "mode": "sharing",
+      "queued": 0,
+      "prediction_hits": 27,
+      "prediction_misses": 572,
+      "embedding_hits": 23,
+      "texts_encoded": 549,
+      "batches": 216
+    }
+  },
+  {
+    "mode": "sharing",
+    "repeat_rate": 0.1,
+    "rps": 30,
+    "requests": 914,
+    "errors": 0,
+    "mean_ms": 237.6872103192857,
+    "p95_ms": 398.55502806642676,
+    "throughput": 30.322039935971926,
+    "server": {
+      "mode": "sharing",
+      "queued": 0,
+      "prediction_hits": 49,
+      "prediction_misses": 865,
+      "embedding_hits": 36,
+      "texts_encoded": 829,
+      "batches": 189
+    }
+  },
+  {
+    "mode": "sharing",
+    "repeat_rate": 0.2,
+    "rps": 1,
+    "requests": 30,
+    "errors": 0,
+    "mean_ms": 99.72247196870502,
+    "p95_ms": 135.1177067261231,
+    "throughput": 1.0336424892555751,
+    "server": {
+      "mode": "sharing",
+      "queued": 0,
+      "prediction_hits": 0,
+      "prediction_misses": 30,
+      "embedding_hits": 1,
+      "texts_encoded": 29,
+      "batches": 28
+    }
+  },
+  {
+    "mode": "sharing",
+    "repeat_rate": 0.2,
+    "rps": 5,
+    "requests": 159,
+    "errors": 0,
+    "mean_ms": 118.84547709471586,
+    "p95_ms": 193.26151624282983,
+    "throughput": 5.302788630482998,
+    "server": {
+      "mode": "sharing",
+      "queued": 0,
+      "prediction_hits": 4,
+      "prediction_misses": 155,
+      "embedding_hits": 11,
+      "texts_encoded": 144,
+      "batches": 126
+    }
+  },
+  {
+    "mode": "sharing",
+    "repeat_rate": 0.2,
+    "rps": 10,
+    "requests": 321,
+    "errors": 0,
+    "mean_ms": 139.8425978023538,
+    "p95_ms": 256.7227659434685,
+    "throughput": 10.69687508621503,
+    "server": {
+      "mode": "sharing",
+      "queued": 0,
+      "prediction_hits": 28,
+      "prediction_misses": 293,
+      "embedding_hits": 21,
+      "texts_encoded": 272,
+      "batches": 191
+    }
+  },
+  {
+    "mode": "sharing",
+    "repeat_rate": 0.2,
+    "rps": 20,
+    "requests": 617,
+    "errors": 0,
+    "mean_ms": 183.21533185468016,
+    "p95_ms": 314.4588873398411,
+    "throughput": 20.565673481760893,
+    "server": {
+      "mode": "sharing",
+      "queued": 0,
+      "prediction_hits": 65,
+      "prediction_misses": 552,
+      "embedding_hits": 40,
+      "texts_encoded": 512,
+      "batches": 229
+    }
+  },
+  {
+    "mode": "sharing",
+    "repeat_rate": 0.2,
+    "rps": 30,
+    "requests": 913,
+    "errors": 0,
+    "mean_ms": 228.37163108760555,
+    "p95_ms": 379.9457988206278,
+    "throughput": 30.30171138551726,
+    "server": {
+      "mode": "sharing",
+      "queued": 0,
+      "prediction_hits": 117,
+      "prediction_misses": 796,
+      "embedding_hits": 48,
+      "texts_encoded": 747,
+      "batches": 193
+    }
+  }
+]

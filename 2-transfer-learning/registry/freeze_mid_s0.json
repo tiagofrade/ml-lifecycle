@@ -1,0 +1,26 @@
+{
+  "run_id": "freeze_mid",
+  "seed": 0,
+  "init": "pretrained",
+  "frozen_layers": [
+    "conv1",
+    "bn1",
+    "layer1",
+    "layer2",
+    "layer3"
+  ],
+  "epochs": 5,
+  "optimizer": "Adam",
+  "lr": 0.001,
+  "batch_size": 64,
+  "image_size": 224,
+  "optimizations": [],
+  "accuracy": 0.8435,
+  "train_time_s": 233.59413789992686,
+  "inference_time_ms": 243.44659000635147,
+  "trainable_params": 8398858,
+  "total_params": 11181642,
+  "device": "cuda",
+  "model_path": "models\\freeze_mid_s0.pt",
+  "created_at": "2026-12-26T19:24:26Z"
+}

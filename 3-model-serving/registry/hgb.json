@@ -1,0 +1,6 @@
+{
+  "model_id": "hgb",
+  "algorithm": "HistGradientBoosting",
+  "accuracy": 0.6435209771640998,
+  "model_path": "models/hgb.pkl"
+}

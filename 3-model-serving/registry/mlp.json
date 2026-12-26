@@ -1,0 +1,6 @@
+{
+  "model_id": "mlp",
+  "algorithm": "PyTorchMLP",
+  "accuracy": 0.6671534784917684,
+  "model_path": "models/mlp.pt"
+}

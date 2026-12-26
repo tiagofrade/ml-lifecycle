@@ -1,0 +1,6 @@
+{
+  "model_id": "logreg",
+  "algorithm": "LogisticRegression",
+  "accuracy": 0.6841476367498672,
+  "model_path": "models/logreg.pkl"
+}
